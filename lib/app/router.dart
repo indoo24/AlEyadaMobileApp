@@ -25,6 +25,8 @@ import '../features/management/assistants_screen.dart';
 import '../features/management/clinics_screen.dart';
 import '../features/management/management_screen.dart';
 import '../features/management/schedule_screen.dart';
+import '../features/medical/medical_history_screen.dart';
+import '../features/medical/medical_record_screen.dart';
 import '../features/profile/account_screen.dart';
 import '../features/profile/edit_profile_screen.dart';
 import '../features/profile/profile_screen.dart';
@@ -48,6 +50,12 @@ class Routes {
   /// The account's own details (names, email) — a doctor's professional profile
   /// lives at [editProfile]; this keeps the original editor reachable.
   static const editAccount = '/account/edit/account';
+
+  /// The patient's medical history, and one record in it. Under [account], so
+  /// the same guard keeps them from anyone without a session.
+  static const medicalHistory = '/account/medical-history';
+  static const medicalRecord = '/account/medical-history/:id';
+  static String medicalRecordPath(String id) => '/account/medical-history/$id';
   static const notifications = '/notifications';
 
   static const signIn = '/sign-in';
@@ -236,6 +244,15 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(path: Routes.editProfile, builder: (_, __) => const ProfileScreen()),
       GoRoute(path: Routes.editAccount, builder: (_, __) => const EditProfileScreen()),
+      GoRoute(
+        path: Routes.medicalHistory,
+        builder: (_, __) => const MedicalHistoryScreen(),
+      ),
+      GoRoute(
+        path: Routes.medicalRecord,
+        builder: (_, state) =>
+            MedicalRecordScreen(id: state.pathParameters['id'] ?? ''),
+      ),
       GoRoute(path: Routes.managementClinics, builder: (_, __) => const ClinicsScreen()),
       GoRoute(path: Routes.managementAssistants, builder: (_, __) => const AssistantsScreen()),
       GoRoute(path: Routes.managementSchedule, builder: (_, __) => const ScheduleScreen()),

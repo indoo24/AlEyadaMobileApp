@@ -74,6 +74,10 @@ void main() {
         GoRoute(path: Routes.account, builder: (_, __) => const AccountScreen()),
         GoRoute(path: Routes.editProfile, builder: (_, __) => const EditProfileScreen()),
         GoRoute(path: Routes.notifications, builder: (_, __) => const NotificationsScreen()),
+        GoRoute(
+          path: Routes.medicalHistory,
+          builder: (_, __) => page('medical history page'),
+        ),
         GoRoute(path: Routes.join, builder: (_, __) => page('join page')),
         GoRoute(path: Routes.signIn, builder: (_, __) => page('sign-in page')),
         GoRoute(path: Routes.signUp, builder: (_, __) => page('sign-up page')),
@@ -146,6 +150,9 @@ void main() {
       await tap(tester, find.byType(BackButton));
       await tap(tester, find.text('الإشعارات'));
       expect(find.byType(NotificationsScreen), findsOneWidget);
+      await tap(tester, find.byType(BackButton));
+      await tap(tester, find.text('التاريخ الطبي'));
+      expect(find.text('medical history page'), findsOneWidget);
     });
 
     testWidgets('joining as a doctor keeps its flow', (tester) async {

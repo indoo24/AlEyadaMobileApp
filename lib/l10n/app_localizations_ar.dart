@@ -2141,4 +2141,230 @@ class LAr extends L {
 
   @override
   String get auPoliciesRetry => 'تعذّر تحميل الشروط. حاول مرة أخرى.';
+
+  @override
+  String get mhTitle => 'التاريخ الطبي';
+
+  @override
+  String get mhSubtitle => 'ملخص حالتك الحالية وسجل زياراتك ووصفاتك.';
+
+  @override
+  String get mhSummaryTitle => 'الملخص الطبي';
+
+  @override
+  String get mhSummaryNote =>
+      'يظهر بجانب كل عنصر مَن أضافه. ما تضيفه بنفسك لا يُعد تشخيصًا طبيًا.';
+
+  @override
+  String get mhConditionsTitle => 'الحالات الحالية';
+
+  @override
+  String get mhAddCondition => 'إضافة حالة';
+
+  @override
+  String get mhNoConditions => 'لا توجد حالات مسجّلة.';
+
+  @override
+  String mhPastConditions(int count) {
+    return 'حالات سابقة ($count)';
+  }
+
+  @override
+  String get mhMedicationsTitle => 'الأدوية / العلاجات الحالية';
+
+  @override
+  String get mhAddMedication => 'إضافة دواء';
+
+  @override
+  String get mhNoMedications => 'لا توجد أدوية مسجّلة.';
+
+  @override
+  String mhPastMedications(int count) {
+    return 'أدوية سابقة ($count)';
+  }
+
+  @override
+  String get mhPrescriptionsTitle => 'آخر الروشتات';
+
+  @override
+  String get mhNoPrescriptions => 'لا توجد روشتات.';
+
+  @override
+  String get mhHistoryTitle => 'التاريخ المرضي';
+
+  @override
+  String get mhAddRecord => 'إضافة سجل طبي';
+
+  @override
+  String get mhNoRecords => 'لا توجد سجلات طبية بعد.';
+
+  @override
+  String mhDiagnosedOn(String date) {
+    return 'تاريخ التشخيص: $date';
+  }
+
+  @override
+  String mhStartedOn(String date) {
+    return 'منذ $date';
+  }
+
+  @override
+  String get mhStatusResolved => 'تم الشفاء';
+
+  @override
+  String get mhStatusStopped => 'متوقف';
+
+  @override
+  String get mhStatusSuperseded => 'تغيّرت الجرعة';
+
+  @override
+  String get mhDoctorConfirmed => 'مؤكَّد من الطبيب';
+
+  @override
+  String get mhResolve => 'تم الشفاء منها';
+
+  @override
+  String get mhReactivate => 'ما زالت مستمرة';
+
+  @override
+  String get mhStop => 'إيقاف الدواء';
+
+  @override
+  String get mhRestart => 'استئناف الدواء';
+
+  @override
+  String get mhChangeDose => 'تغيير الجرعة';
+
+  @override
+  String get mhActions => 'خيارات';
+
+  @override
+  String get mhKindPrescription => 'روشتة';
+
+  @override
+  String get mhKindLabReport => 'تقرير تحاليل';
+
+  @override
+  String get mhKindImaging => 'أشعة';
+
+  @override
+  String get mhKindOther => 'ملف';
+
+  @override
+  String get mhConditionLabel => 'اسم الحالة';
+
+  @override
+  String get mhConditionHint => 'مثال: ضغط الدم المرتفع';
+
+  @override
+  String get mhDiagnosedAt => 'تاريخ التشخيص (اختياري)';
+
+  @override
+  String get mhPickDate => 'اختر التاريخ';
+
+  @override
+  String get mhClearDate => 'مسح التاريخ';
+
+  @override
+  String get mhMedicationName => 'اسم الدواء';
+
+  @override
+  String get mhDosage => 'الجرعة (اختياري)';
+
+  @override
+  String get mhDosageHint => 'مثال: ٥٠٠ مجم';
+
+  @override
+  String get mhInstructions => 'طريقة الاستخدام (اختياري)';
+
+  @override
+  String get mhInstructionsHint => 'مثال: قرص بعد الإفطار';
+
+  @override
+  String get mhNote => 'ملاحظة (اختياري)';
+
+  @override
+  String get mhRecordDescription => 'ماذا حدث؟';
+
+  @override
+  String get mhRecordDescriptionHint =>
+      'الأعراض، التشخيص، وما قيل لك في الزيارة.';
+
+  @override
+  String get mhRecordDate => 'تاريخ الزيارة';
+
+  @override
+  String get mhTreatment => 'العلاج';
+
+  @override
+  String get mhFieldRequired => 'هذا الحقل مطلوب.';
+
+  @override
+  String mhTooLong(int max) {
+    return 'النص أطول من المسموح ($max حرفًا).';
+  }
+
+  @override
+  String get mhRecordTitle => 'السجل الطبي';
+
+  @override
+  String get mhDescription => 'الوصف';
+
+  @override
+  String get mhAttachments => 'المرفقات';
+
+  @override
+  String mhAttachmentCount(int count) {
+    return 'مرفقات: $count';
+  }
+
+  @override
+  String get mhAmendments => 'التصحيحات';
+
+  @override
+  String get mhAmend => 'إضافة تصحيح';
+
+  @override
+  String get mhAmendedBadge => 'مُصحَّح';
+
+  @override
+  String get mhAmendmentOf => 'تصحيح لسجل سابق';
+
+  @override
+  String get mhEdit => 'تعديل';
+
+  @override
+  String get mhDelete => 'حذف';
+
+  @override
+  String get mhDeleteConfirmTitle => 'حذف هذا السجل؟';
+
+  @override
+  String get mhDeleteConfirmBody =>
+      'سيُحذف السجل من تاريخك الطبي ولا يمكن التراجع عن ذلك.';
+
+  @override
+  String get mhDeleted => 'تم حذف السجل.';
+
+  @override
+  String get mhLocked => 'هذا السجل مقفل ولا يمكن تعديله.';
+
+  @override
+  String get mhViewBooking => 'عرض الحجز';
+
+  @override
+  String get mhRecordGone => 'لم يعد هذا السجل متاحًا.';
+
+  @override
+  String get mhCannotPreview =>
+      'لا يمكن عرض هذا النوع من الملفات داخل التطبيق.';
+
+  @override
+  String get mhOpenRecord => 'عرض السجل';
+
+  @override
+  String get mhSectionError => 'تعذّر تحميل هذا القسم.';
+
+  @override
+  String get mhSaved => 'تم الحفظ.';
 }

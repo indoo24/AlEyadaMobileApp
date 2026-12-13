@@ -2136,4 +2136,230 @@ class LEn extends L {
 
   @override
   String get auPoliciesRetry => 'Couldn\'t load the terms. Please try again.';
+
+  @override
+  String get mhTitle => 'Medical history';
+
+  @override
+  String get mhSubtitle =>
+      'A summary of your current health, your visits and your prescriptions.';
+
+  @override
+  String get mhSummaryTitle => 'Medical summary';
+
+  @override
+  String get mhSummaryNote =>
+      'Each item shows who added it. What you add yourself is not a medical diagnosis.';
+
+  @override
+  String get mhConditionsTitle => 'Current conditions';
+
+  @override
+  String get mhAddCondition => 'Add condition';
+
+  @override
+  String get mhNoConditions => 'No conditions recorded.';
+
+  @override
+  String mhPastConditions(int count) {
+    return 'Past conditions ($count)';
+  }
+
+  @override
+  String get mhMedicationsTitle => 'Current medications / treatments';
+
+  @override
+  String get mhAddMedication => 'Add medication';
+
+  @override
+  String get mhNoMedications => 'No medications recorded.';
+
+  @override
+  String mhPastMedications(int count) {
+    return 'Past medications ($count)';
+  }
+
+  @override
+  String get mhPrescriptionsTitle => 'Latest prescriptions';
+
+  @override
+  String get mhNoPrescriptions => 'No prescriptions.';
+
+  @override
+  String get mhHistoryTitle => 'Medical records';
+
+  @override
+  String get mhAddRecord => 'Add medical record';
+
+  @override
+  String get mhNoRecords => 'No medical records yet.';
+
+  @override
+  String mhDiagnosedOn(String date) {
+    return 'Diagnosed: $date';
+  }
+
+  @override
+  String mhStartedOn(String date) {
+    return 'Since $date';
+  }
+
+  @override
+  String get mhStatusResolved => 'Resolved';
+
+  @override
+  String get mhStatusStopped => 'Stopped';
+
+  @override
+  String get mhStatusSuperseded => 'Dose changed';
+
+  @override
+  String get mhDoctorConfirmed => 'Confirmed by a doctor';
+
+  @override
+  String get mhResolve => 'Mark as resolved';
+
+  @override
+  String get mhReactivate => 'Still ongoing';
+
+  @override
+  String get mhStop => 'Stop medication';
+
+  @override
+  String get mhRestart => 'Restart medication';
+
+  @override
+  String get mhChangeDose => 'Change dose';
+
+  @override
+  String get mhActions => 'Options';
+
+  @override
+  String get mhKindPrescription => 'Prescription';
+
+  @override
+  String get mhKindLabReport => 'Lab report';
+
+  @override
+  String get mhKindImaging => 'Imaging';
+
+  @override
+  String get mhKindOther => 'File';
+
+  @override
+  String get mhConditionLabel => 'Condition';
+
+  @override
+  String get mhConditionHint => 'e.g. High blood pressure';
+
+  @override
+  String get mhDiagnosedAt => 'Date diagnosed (optional)';
+
+  @override
+  String get mhPickDate => 'Choose a date';
+
+  @override
+  String get mhClearDate => 'Clear date';
+
+  @override
+  String get mhMedicationName => 'Medicine name';
+
+  @override
+  String get mhDosage => 'Dose (optional)';
+
+  @override
+  String get mhDosageHint => 'e.g. 500 mg';
+
+  @override
+  String get mhInstructions => 'How to take it (optional)';
+
+  @override
+  String get mhInstructionsHint => 'e.g. One tablet after breakfast';
+
+  @override
+  String get mhNote => 'Note (optional)';
+
+  @override
+  String get mhRecordDescription => 'What happened?';
+
+  @override
+  String get mhRecordDescriptionHint =>
+      'Symptoms, diagnosis, and what you were told at the visit.';
+
+  @override
+  String get mhRecordDate => 'Visit date';
+
+  @override
+  String get mhTreatment => 'Treatment';
+
+  @override
+  String get mhFieldRequired => 'This field is required.';
+
+  @override
+  String mhTooLong(int max) {
+    return 'This is longer than allowed ($max characters).';
+  }
+
+  @override
+  String get mhRecordTitle => 'Medical record';
+
+  @override
+  String get mhDescription => 'Description';
+
+  @override
+  String get mhAttachments => 'Attachments';
+
+  @override
+  String mhAttachmentCount(int count) {
+    return 'Attachments: $count';
+  }
+
+  @override
+  String get mhAmendments => 'Corrections';
+
+  @override
+  String get mhAmend => 'Add a correction';
+
+  @override
+  String get mhAmendedBadge => 'Corrected';
+
+  @override
+  String get mhAmendmentOf => 'Correction to an earlier record';
+
+  @override
+  String get mhEdit => 'Edit';
+
+  @override
+  String get mhDelete => 'Delete';
+
+  @override
+  String get mhDeleteConfirmTitle => 'Delete this record?';
+
+  @override
+  String get mhDeleteConfirmBody =>
+      'The record will be removed from your medical history. This can\'t be undone.';
+
+  @override
+  String get mhDeleted => 'Record deleted.';
+
+  @override
+  String get mhLocked => 'This record is locked and can\'t be changed.';
+
+  @override
+  String get mhViewBooking => 'View booking';
+
+  @override
+  String get mhRecordGone => 'This record is no longer available.';
+
+  @override
+  String get mhCannotPreview => 'This type of file can\'t be shown in the app.';
+
+  @override
+  String get mhOpenRecord => 'Open record';
+
+  @override
+  String get mhSectionError => 'This section couldn\'t be loaded.';
+
+  @override
+  String get mhSaved => 'Saved.';
 }

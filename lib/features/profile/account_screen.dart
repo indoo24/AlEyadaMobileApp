@@ -49,6 +49,11 @@ class AccountScreen extends ConsumerWidget {
               onTap: () => context.push(Routes.editProfile),
             ),
             SettingsRow(
+              icon: Icons.medical_information_outlined,
+              label: l.mhTitle,
+              onTap: () => context.push(Routes.medicalHistory),
+            ),
+            SettingsRow(
               icon: Icons.notifications_none_rounded,
               label: l.navNotifications,
               badge: unread > 0 ? l.acUnreadBadge(unread > 99 ? 99 : unread) : null,

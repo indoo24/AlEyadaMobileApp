@@ -1,5 +1,7 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:developer' as developer;
+import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 
@@ -396,6 +398,49 @@ class ApiClient {
       options: Options(method: method),
     ),
   );
+
+  /// A file's bytes and the type the server declared for them, through the
+  /// same authentication, refresh and session checks as every other request.
+  /// Nothing is written to disk.
+  Future<({Uint8List bytes, String? contentType})> getBytes(
+    String path, {
+    CancelToken? cancelToken,
+  }) async {
+    try {
+      final res = await _dio.get<List<int>>(
+        path,
+        cancelToken: cancelToken,
+        options: Options(responseType: ResponseType.bytes),
+      );
+      return (
+        bytes: Uint8List.fromList(res.data ?? const []),
+        contentType: res.headers.value(Headers.contentTypeHeader),
+      );
+    } on DioException catch (e) {
+      final inner = e.error;
+      if (inner is ApiException) throw inner;
+      // An error arrives as bytes too: read its envelope so the message and
+      // codes are the same as for any other request.
+      final raw = e.response?.data;
+      if (raw is List<int>) {
+        Object? decoded;
+        try {
+          decoded = jsonDecode(utf8.decode(raw));
+        } catch (_) {}
+        throw ApiException.fromDio(
+          e.copyWith(
+            response: Response<dynamic>(
+              requestOptions: e.requestOptions,
+              statusCode: e.response!.statusCode,
+              headers: e.response!.headers,
+              data: decoded,
+            ),
+          ),
+        );
+      }
+      throw ApiException.fromDio(e);
+    }
+  }
 
   Future<dynamic> _send(Future<Response<dynamic>> Function() run) async {
     try {

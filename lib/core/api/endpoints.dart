@@ -90,6 +90,44 @@ class Endpoints {
   // --- patient account ----------------------------------------------------
   static const patientProfile = '/patients/me/';
 
+  // --- patient medical history ---------------------------------------------
+  // Every path is the caller's own ("me"): the server decides whose data it
+  // is, from the token. No patient id is ever sent.
+
+  /// GET active and resolved conditions, medications and recent prescriptions.
+  static const clinicalBrief = '/patients/me/clinical-brief/';
+
+  /// POST a condition the patient reports.
+  static const myConditions = '/patients/me/conditions/';
+  static String conditionResolve(String id) =>
+      '/patients/me/conditions/$id/resolve/';
+  static String conditionReactivate(String id) =>
+      '/patients/me/conditions/$id/reactivate/';
+
+  /// POST a medication the patient reports.
+  static const myMedications = '/patients/me/medications/';
+  static String medicationChange(String id) =>
+      '/patients/me/medications/$id/change/';
+  static String medicationStop(String id) =>
+      '/patients/me/medications/$id/stop/';
+  static String medicationReactivate(String id) =>
+      '/patients/me/medications/$id/reactivate/';
+
+  /// GET the patient's records, paginated.
+  static const myMedicalRecords = '/patients/me/medical-records/';
+  static const myMedicalRecordCreate = '/patients/me/medical-records/create/';
+
+  /// PATCH or DELETE one of the patient's own records.
+  static String myMedicalRecord(String id) =>
+      '/patients/me/medical-records/$id/';
+  static String myMedicalRecordAmend(String id) =>
+      '/patients/me/medical-records/$id/amend/';
+
+  /// GET a clinical attachment's file. Permission is checked again on the
+  /// server, so the file is never reachable by URL alone.
+  static String medicalAttachmentDownload(String id) =>
+      '/medical-records/attachments/$id/download/';
+
   // --- reviews ------------------------------------------------------------
   static const reviewable = '/reviews/reviewable/';
   static const reviewCreate = '/reviews/create/';

@@ -354,12 +354,16 @@ void main() {
         Routes.editProfile,
         Routes.management,
         Routes.bookingPath('42'),
+        Routes.medicalHistory,
+        Routes.medicalRecordPath('r1'),
       ]) {
         container.read(routerProvider).go(path);
         await settle(tester);
         expect(location(), startsWith(Routes.signIn), reason: path);
         expect(find.byType(SignInScreen), findsOneWidget, reason: path);
       }
+      // Not one request for anyone's medical history was made.
+      expect(server.calls.where((p) => p.startsWith('/patients/me/')), isEmpty);
     });
 
     testWidgets('from that sign-in screen, "continue as guest" goes Home, '

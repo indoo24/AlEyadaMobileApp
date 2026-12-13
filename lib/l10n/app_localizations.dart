@@ -3930,6 +3930,426 @@ abstract class L {
   /// In ar, this message translates to:
   /// **'تعذّر تحميل الشروط. حاول مرة أخرى.'**
   String get auPoliciesRetry;
+
+  /// No description provided for @mhTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التاريخ الطبي'**
+  String get mhTitle;
+
+  /// No description provided for @mhSubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملخص حالتك الحالية وسجل زياراتك ووصفاتك.'**
+  String get mhSubtitle;
+
+  /// No description provided for @mhSummaryTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الملخص الطبي'**
+  String get mhSummaryTitle;
+
+  /// No description provided for @mhSummaryNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'يظهر بجانب كل عنصر مَن أضافه. ما تضيفه بنفسك لا يُعد تشخيصًا طبيًا.'**
+  String get mhSummaryNote;
+
+  /// No description provided for @mhConditionsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الحالات الحالية'**
+  String get mhConditionsTitle;
+
+  /// No description provided for @mhAddCondition.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة حالة'**
+  String get mhAddCondition;
+
+  /// No description provided for @mhNoConditions.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد حالات مسجّلة.'**
+  String get mhNoConditions;
+
+  /// No description provided for @mhPastConditions.
+  ///
+  /// In ar, this message translates to:
+  /// **'حالات سابقة ({count})'**
+  String mhPastConditions(int count);
+
+  /// No description provided for @mhMedicationsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأدوية / العلاجات الحالية'**
+  String get mhMedicationsTitle;
+
+  /// No description provided for @mhAddMedication.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة دواء'**
+  String get mhAddMedication;
+
+  /// No description provided for @mhNoMedications.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد أدوية مسجّلة.'**
+  String get mhNoMedications;
+
+  /// No description provided for @mhPastMedications.
+  ///
+  /// In ar, this message translates to:
+  /// **'أدوية سابقة ({count})'**
+  String mhPastMedications(int count);
+
+  /// No description provided for @mhPrescriptionsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'آخر الروشتات'**
+  String get mhPrescriptionsTitle;
+
+  /// No description provided for @mhNoPrescriptions.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد روشتات.'**
+  String get mhNoPrescriptions;
+
+  /// No description provided for @mhHistoryTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'التاريخ المرضي'**
+  String get mhHistoryTitle;
+
+  /// No description provided for @mhAddRecord.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة سجل طبي'**
+  String get mhAddRecord;
+
+  /// No description provided for @mhNoRecords.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا توجد سجلات طبية بعد.'**
+  String get mhNoRecords;
+
+  /// No description provided for @mhDiagnosedOn.
+  ///
+  /// In ar, this message translates to:
+  /// **'تاريخ التشخيص: {date}'**
+  String mhDiagnosedOn(String date);
+
+  /// No description provided for @mhStartedOn.
+  ///
+  /// In ar, this message translates to:
+  /// **'منذ {date}'**
+  String mhStartedOn(String date);
+
+  /// No description provided for @mhStatusResolved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم الشفاء'**
+  String get mhStatusResolved;
+
+  /// No description provided for @mhStatusStopped.
+  ///
+  /// In ar, this message translates to:
+  /// **'متوقف'**
+  String get mhStatusStopped;
+
+  /// No description provided for @mhStatusSuperseded.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيّرت الجرعة'**
+  String get mhStatusSuperseded;
+
+  /// No description provided for @mhDoctorConfirmed.
+  ///
+  /// In ar, this message translates to:
+  /// **'مؤكَّد من الطبيب'**
+  String get mhDoctorConfirmed;
+
+  /// No description provided for @mhResolve.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم الشفاء منها'**
+  String get mhResolve;
+
+  /// No description provided for @mhReactivate.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما زالت مستمرة'**
+  String get mhReactivate;
+
+  /// No description provided for @mhStop.
+  ///
+  /// In ar, this message translates to:
+  /// **'إيقاف الدواء'**
+  String get mhStop;
+
+  /// No description provided for @mhRestart.
+  ///
+  /// In ar, this message translates to:
+  /// **'استئناف الدواء'**
+  String get mhRestart;
+
+  /// No description provided for @mhChangeDose.
+  ///
+  /// In ar, this message translates to:
+  /// **'تغيير الجرعة'**
+  String get mhChangeDose;
+
+  /// No description provided for @mhActions.
+  ///
+  /// In ar, this message translates to:
+  /// **'خيارات'**
+  String get mhActions;
+
+  /// No description provided for @mhKindPrescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'روشتة'**
+  String get mhKindPrescription;
+
+  /// No description provided for @mhKindLabReport.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقرير تحاليل'**
+  String get mhKindLabReport;
+
+  /// No description provided for @mhKindImaging.
+  ///
+  /// In ar, this message translates to:
+  /// **'أشعة'**
+  String get mhKindImaging;
+
+  /// No description provided for @mhKindOther.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملف'**
+  String get mhKindOther;
+
+  /// No description provided for @mhConditionLabel.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم الحالة'**
+  String get mhConditionLabel;
+
+  /// No description provided for @mhConditionHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: ضغط الدم المرتفع'**
+  String get mhConditionHint;
+
+  /// No description provided for @mhDiagnosedAt.
+  ///
+  /// In ar, this message translates to:
+  /// **'تاريخ التشخيص (اختياري)'**
+  String get mhDiagnosedAt;
+
+  /// No description provided for @mhPickDate.
+  ///
+  /// In ar, this message translates to:
+  /// **'اختر التاريخ'**
+  String get mhPickDate;
+
+  /// No description provided for @mhClearDate.
+  ///
+  /// In ar, this message translates to:
+  /// **'مسح التاريخ'**
+  String get mhClearDate;
+
+  /// No description provided for @mhMedicationName.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسم الدواء'**
+  String get mhMedicationName;
+
+  /// No description provided for @mhDosage.
+  ///
+  /// In ar, this message translates to:
+  /// **'الجرعة (اختياري)'**
+  String get mhDosage;
+
+  /// No description provided for @mhDosageHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: ٥٠٠ مجم'**
+  String get mhDosageHint;
+
+  /// No description provided for @mhInstructions.
+  ///
+  /// In ar, this message translates to:
+  /// **'طريقة الاستخدام (اختياري)'**
+  String get mhInstructions;
+
+  /// No description provided for @mhInstructionsHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'مثال: قرص بعد الإفطار'**
+  String get mhInstructionsHint;
+
+  /// No description provided for @mhNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملاحظة (اختياري)'**
+  String get mhNote;
+
+  /// No description provided for @mhRecordDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'ماذا حدث؟'**
+  String get mhRecordDescription;
+
+  /// No description provided for @mhRecordDescriptionHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأعراض، التشخيص، وما قيل لك في الزيارة.'**
+  String get mhRecordDescriptionHint;
+
+  /// No description provided for @mhRecordDate.
+  ///
+  /// In ar, this message translates to:
+  /// **'تاريخ الزيارة'**
+  String get mhRecordDate;
+
+  /// No description provided for @mhTreatment.
+  ///
+  /// In ar, this message translates to:
+  /// **'العلاج'**
+  String get mhTreatment;
+
+  /// No description provided for @mhFieldRequired.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الحقل مطلوب.'**
+  String get mhFieldRequired;
+
+  /// No description provided for @mhTooLong.
+  ///
+  /// In ar, this message translates to:
+  /// **'النص أطول من المسموح ({max} حرفًا).'**
+  String mhTooLong(int max);
+
+  /// No description provided for @mhRecordTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'السجل الطبي'**
+  String get mhRecordTitle;
+
+  /// No description provided for @mhDescription.
+  ///
+  /// In ar, this message translates to:
+  /// **'الوصف'**
+  String get mhDescription;
+
+  /// No description provided for @mhAttachments.
+  ///
+  /// In ar, this message translates to:
+  /// **'المرفقات'**
+  String get mhAttachments;
+
+  /// No description provided for @mhAttachmentCount.
+  ///
+  /// In ar, this message translates to:
+  /// **'مرفقات: {count}'**
+  String mhAttachmentCount(int count);
+
+  /// No description provided for @mhAmendments.
+  ///
+  /// In ar, this message translates to:
+  /// **'التصحيحات'**
+  String get mhAmendments;
+
+  /// No description provided for @mhAmend.
+  ///
+  /// In ar, this message translates to:
+  /// **'إضافة تصحيح'**
+  String get mhAmend;
+
+  /// No description provided for @mhAmendedBadge.
+  ///
+  /// In ar, this message translates to:
+  /// **'مُصحَّح'**
+  String get mhAmendedBadge;
+
+  /// No description provided for @mhAmendmentOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصحيح لسجل سابق'**
+  String get mhAmendmentOf;
+
+  /// No description provided for @mhEdit.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعديل'**
+  String get mhEdit;
+
+  /// No description provided for @mhDelete.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف'**
+  String get mhDelete;
+
+  /// No description provided for @mhDeleteConfirmTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'حذف هذا السجل؟'**
+  String get mhDeleteConfirmTitle;
+
+  /// No description provided for @mhDeleteConfirmBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيُحذف السجل من تاريخك الطبي ولا يمكن التراجع عن ذلك.'**
+  String get mhDeleteConfirmBody;
+
+  /// No description provided for @mhDeleted.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم حذف السجل.'**
+  String get mhDeleted;
+
+  /// No description provided for @mhLocked.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا السجل مقفل ولا يمكن تعديله.'**
+  String get mhLocked;
+
+  /// No description provided for @mhViewBooking.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض الحجز'**
+  String get mhViewBooking;
+
+  /// No description provided for @mhRecordGone.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يعد هذا السجل متاحًا.'**
+  String get mhRecordGone;
+
+  /// No description provided for @mhCannotPreview.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا يمكن عرض هذا النوع من الملفات داخل التطبيق.'**
+  String get mhCannotPreview;
+
+  /// No description provided for @mhOpenRecord.
+  ///
+  /// In ar, this message translates to:
+  /// **'عرض السجل'**
+  String get mhOpenRecord;
+
+  /// No description provided for @mhSectionError.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تحميل هذا القسم.'**
+  String get mhSectionError;
+
+  /// No description provided for @mhSaved.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم الحفظ.'**
+  String get mhSaved;
 }
 
 class _LDelegate extends LocalizationsDelegate<L> {
